@@ -135,7 +135,7 @@ function SkillCard({ group, index }) {
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.5, delay: 0.1 + index * 0.1, ease: [0.16, 1, 0.3, 1] }}
     >
-      <TiltCard className="group relative overflow-hidden rounded-2xl border border-border bg-surface p-7">
+      <TiltCard className="squircle group relative overflow-hidden border border-border bg-surface p-7">
         <div
           className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           style={{ boxShadow: `inset 0 0 0 1px ${group.color}55` }}
@@ -143,7 +143,7 @@ function SkillCard({ group, index }) {
         <div style={{ transform: "translateZ(40px)" }} className="relative">
           <div className="mb-6 flex items-center gap-3">
             <div
-              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-110"
+              className="squircle-sm flex h-12 w-12 shrink-0 items-center justify-center transition-transform duration-300 group-hover:scale-110"
               style={{ background: `${group.color}1A`, color: group.color }}
             >
               <GroupIcon size={22} strokeWidth={1.75} />
@@ -180,7 +180,7 @@ function EducationCard({ edu, index }) {
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.5, delay: 0.1 + index * 0.1, ease: [0.16, 1, 0.3, 1] }}
     >
-      <TiltCard className="group relative overflow-hidden rounded-2xl border border-border bg-surface p-7">
+      <TiltCard className="squircle group relative overflow-hidden border border-border bg-surface p-7">
         <div
           className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           style={{ boxShadow: `inset 0 0 0 1px ${edu.color}55` }}
@@ -188,7 +188,7 @@ function EducationCard({ edu, index }) {
         <div style={{ transform: "translateZ(40px)" }} className="relative">
           <div className="mb-5 flex items-center gap-3">
             <div
-              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-110"
+              className="squircle-sm flex h-12 w-12 shrink-0 items-center justify-center transition-transform duration-300 group-hover:scale-110"
               style={{ background: `${edu.color}1A`, color: edu.color }}
             >
               <EduIcon size={22} strokeWidth={1.75} />

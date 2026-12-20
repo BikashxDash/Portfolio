@@ -157,7 +157,7 @@ export default function Contact() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: 0.15 + i * 0.08, ease: [0.16, 1, 0.3, 1] }}
                 whileHover={{ x: 6 }}
-                className="group flex items-center justify-between rounded-2xl border border-border bg-surface px-6 py-5 transition-colors hover:border-accent/40"
+                className="squircle group flex items-center justify-between border border-border bg-surface px-6 py-5 transition-colors hover:border-accent/40"
               >
                 <div className="flex items-center gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent">
