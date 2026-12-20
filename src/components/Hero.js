@@ -115,7 +115,7 @@ export default function Hero() {
       />
 
       {/* Content: text left, photo right */}
-      <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center gap-10 px-4 pb-16 pt-28 lg:flex-row lg:justify-center lg:gap-24">
+      <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center gap-10 px-4 pb-16 pt-28 lg:flex-row lg:justify-between lg:gap-12">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -130,10 +130,10 @@ export default function Hero() {
             <h1 className="font-display text-2xl font-semibold leading-tight text-text-primary md:text-5xl">
               Full-stack developer, building toward SDE roles.
             </h1>
-            <p className="mt-5 max-w-md text-base text-text-secondary md:text-lg mx-auto lg:mx-0">
-              Final-year CS student who ships real products, not just
-              projects — from database schema to pixel-perfect UI. Currently
-              deep in DSA prep, chasing an SDE role at Atlassian.
+            <p className="mx-auto mt-5 max-w-md text-base text-text-secondary md:text-lg lg:mx-0">
+              I build products people actually use, not prototypes that sit in
+              a repo, from database schema to the last pixel. Right now I am
+              deep in DSA and system design prep, with Atlassian as my target.
             </p>
           </div>
 

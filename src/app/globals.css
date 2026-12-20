@@ -64,4 +64,28 @@ body {
     border: 1px solid var(--border-color);
     backdrop-filter: blur(20px);
   }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .squircle {
+    border-radius: 1rem;
+  }
+  .squircle-sm {
+    border-radius: 0.75rem;
+  }
+  @supports (corner-shape: squircle) {
+    .squircle {
+      corner-shape: squircle;
+      border-radius: 2rem;
+    }
+    .squircle-sm {
+      corner-shape: squircle;
+      border-radius: 1.25rem;
+    }
+  }
 }
