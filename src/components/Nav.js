@@ -46,7 +46,7 @@ export default function Nav() {
         {/* Pill 1: name */}
         <div className="glass-panel rounded-full px-5 py-2.5">
           <a
-            href="#"
+            href="#home"
             className="inline-block font-display text-sm font-semibold text-accent transition-transform duration-300 hover:scale-110"
           >
             <span className="md:hidden">B</span>

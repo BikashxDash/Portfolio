@@ -1,5 +1,6 @@
 import Nav from "@/components/Nav"
 import Hero from "@/components/Hero";
+import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Work from "@/components/Work";
 import Contact from "@/components/Contact";
@@ -11,6 +12,7 @@ export default function Home() {
     <main className="bg-bg">
       <Nav />
       <Hero />
+      <About />
       <Skills />
       <Work />
       <Contact />
